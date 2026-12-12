@@ -1,5 +1,14 @@
 [
     {
+        "name": "Real-Time Motor-Imagery BCI",
+        "image": "realtime-mi-bci/cover.png",
+        "url": "/proj/realtime-mi-bci",
+        "date": "Dec 2026",
+        "tags": ["Signal Processing", "Machine Learning", "Biomedical"],
+        "main": "true",
+        "id": "realtime-mi-bci"
+    },
+    {
         "name": "Classroom L419 Digital Twin",
         "image": "classroom-digital-twin/cover.jpg",
         "url": "/proj/classroom-digital-twin",
